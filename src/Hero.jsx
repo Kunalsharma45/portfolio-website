@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import Button from "./Button";
-import heroImage from "./assets/hero.png";
+import heroImage from "./assets/profile.jpeg";
 
 const TITLES = ["Full Stack Developer", "MERN Stack Developer"];
 
